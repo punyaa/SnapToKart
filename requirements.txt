@@ -1,16 +1,5 @@
-# For LLMs / reasoning
-openai
-
-# For image handling
-pillow
-
-# For web requests / APIs
 requests
-
-# For data handling
-numpy
-pandas
-
-# Optional: if you use a web demo
-streamlit
-gradio
+langgraph
+python-dotenv
+beautifulsoup4
+lxml

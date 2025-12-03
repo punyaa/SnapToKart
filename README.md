@@ -1,7 +1,5 @@
 # SnapToKart
 An AI agent that identifies products from images, tracks prices across platforms,and automatically helps you buy at the best deal
-<<<<<<< HEAD
-=======
 
 # Snap to Cart
 **Tagline:** Snap an image, track prices, buy smart.
@@ -21,4 +19,3 @@ Run the Colab/Kaggle notebook: [demo.ipynb](demo.ipynb)
 ```bash
 git clone https://github.com/yourusername/snap-to-cart.git
 cd snap-to-cart
->>>>>>> 0f3533c (initial sync)
